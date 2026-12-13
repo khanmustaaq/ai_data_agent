@@ -1,0 +1,23 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# # Generated data
+# data/extract/
+# data/transform/
+
+# Debug files
+test_schema.txt
+test_schema_details.txt
+
+# IDE
+.vscode/
+.idea/
